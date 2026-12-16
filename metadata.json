@@ -1,0 +1,6 @@
+{
+  "name": "LOEWE 線上精品店",
+  "description": "探索 LOEWE 2026 秋冬系列、經典 Puzzle 與 Flamenco 皮件、時裝服飾與植物香氛。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,598 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOEWE 線上精品店 — 首頁與新品總覽</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b2f4a4a1d5c2a03c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C07A4B',
+        'light-primary': '#002A50',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E4068',
+        'light-on-primary-container': '#8DACDA',
+        'light-secondary': '#8B4F24',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFAF7B',
+        'light-on-secondary-container': '#794016',
+        'light-tertiary': '#3C2400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#593800',
+        'light-on-tertiary-container': '#D2A262',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EEEDF1',
+        'light-surface-container-high': '#E8E8EC',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#DFE2EC',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#73777F',
+        'light-outline-variant': '#C3C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#A9C8F8',
+        'dark-primary': '#A9C8F8',
+        'dark-on-primary': '#0A3158',
+        'dark-primary-container': '#1E4068',
+        'dark-on-primary-container': '#8DACDA',
+        'dark-secondary': '#FFB688',
+        'dark-on-secondary': '#512400',
+        'dark-secondary-container': '#6F380E',
+        'dark-on-secondary-container': '#F1A371',
+        'dark-tertiary': '#F1BE7B',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#593800',
+        'dark-on-tertiary-container': '#D2A262',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2023',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#333538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C3C6CF',
+        'dark-outline': '#8D9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#40608A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen flex flex-col max-w-[390px] mx-auto bg-light-surface">
+
+    <!-- Native App Top Bar -->
+    <header id="app-header" class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin py-gutter-sm flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between">
+        <a href="#" class="font-headline text-headline-md tracking-widest text-light-on-surface font-semibold">LOEWE</a>
+
+        <div class="flex items-center gap-gutter-xs">
+          <button id="search-toggle-btn" onclick="toggleSearchBar(event)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="搜尋商品" aria-expanded="false" aria-controls="search-bar-panel" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]">search</span>
+          </button>
+          <a href="../wishlist/Wishlist.html" aria-label="我的收藏" class="relative inline-flex items-center justify-center w-10 h-10 rounded-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+            <span id="wishlist-badge" data-design-text-token="label-sm" class="absolute top-1.5 right-1.5 min-w-[16px] h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Expandable Search Input Panel -->
+      <div id="search-bar-panel" class="hidden flex items-center gap-gutter-xs pb-gutter-xs">
+        <div class="relative flex-1 flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3">search</span>
+          <input id="search-input" type="text" placeholder="搜尋 LOEWE 商品、品牌或分類..." oninput="handleSearch(this.value)" aria-label="搜尋商品關鍵字" class="w-full pl-9 pr-9 py-2 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          <button id="search-clear-btn" type="button" onclick="clearSearch()" aria-label="清除搜尋內容" class="hidden absolute right-2 w-6 h-6 rounded-full items-center justify-center text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[16px]">cancel</span>
+          </button>
+        </div>
+        <button id="search-close-btn" type="button" onclick="closeSearchBar()" aria-label="關閉搜尋" class="inline-flex items-center justify-center px-gutter-sm py-2 rounded-sm font-label text-label-md text-light-primary hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-md">關閉</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl pb-24">
+
+      <!-- Hero Campaign Gallery Banner -->
+      <section id="hero-campaign" aria-label="2026 秋冬形象特輯" class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="relative aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtu50zqBUZuNPEvvSYuE0hTAkTcaMyTLeHtAQSFRJPNJxm1_DZnL7AJIEhsedfxFjQr-KJBrcOeXsHhhRKKK-YnzA9vNj3v-ibn50Cw97dZy-6GcQs6FxEAbZgrF2MITiDr4xy8mOqTlhPGLtvPwC0riKV6cXVSDCoRZaE1aro3ZqTEgysLFhoM5PDcwwZsnSxCha4hYx8ZAje4w76v6obUkvYT71WJmVmnQv9vHx5_aF8Y07KpJR4B1Hz2k8" alt="LOEWE Puzzle 經典幾何小牛皮肩背包展示於西班牙洞石與地中海光影之中" class="w-full h-full object-cover" data-stitch-original-src="33fcffb88d27f52e===../../images/hero_campaign_loewe.jpg">
+        </div>
+        <div class="px-page-margin py-gutter-lg flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">AUTUMN / WINTER 2026</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">西班牙工藝與幾何美學</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">探索全新 Puzzle 與 Flamenco 柔韌皮件，感受馬德里工坊的細膩手感與當代輪廓。</p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="../catalog-filter/CatalogFilter.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">探索全系列</span>
+            </a>
+            <a href="../product-detail/ProductDetail.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-md py-3 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">鑑賞主推包款</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW PRODUCTS + SELECT FILTER Header (Inspired by shop.gmm-tv.com) -->
+      <section id="new-products" class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">LOEWE BOUTIQUE</span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">NEW PRODUCTS</h2>
+          </div>
+
+          <a href="../catalog-filter/CatalogFilter.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-md">SELECT FILTER</span>
+          </a>
+        </div>
+
+        <!-- Horizontal Category Filter Chips -->
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs" role="tablist" aria-label="商品分類快速篩選">
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" onclick="filterHome(&#39;all&#39;, this)" class="shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md">
+            <span data-design-text-token="label-md">全部新品</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="filterHome(&#39;bags&#39;, this)" class="shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:border-light-primary">
+            <span data-design-text-token="label-md">經典包款</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="filterHome(&#39;rtw&#39;, this)" class="shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:border-light-primary">
+            <span data-design-text-token="label-md">時裝服飾</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="filterHome(&#39;scent&#39;, this)" class="shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:border-light-primary">
+            <span data-design-text-token="label-md">香氛居家</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" onclick="filterHome(&#39;capsule&#39;, this)" class="shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:border-light-primary">
+            <span data-design-text-token="label-md">聯名系列</span>
+          </button>
+        </div>
+
+        <!-- 2-Column Mobile Product Grid -->
+        <div id="home-grid" class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Product 1 -->
+          <a href="../product-detail/ProductDetail.html" data-category="bags" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-item bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col overflow-hidden hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3Fyg1riJlRoazNXjvp2WF2PYcw4Ii5kqKUPpFz_H8U-SGmfT6vEdywChj887IRY-xHXfB3E2_b943j0unQaExuLMKANe9LGwExsCUYn5P-NM1ZL1eWfoHiZQBPIFPijM08n2Yt6aSTZlvtsb1X-eN8F2K-XVkIsi5xmeFdjNkV0MV7UxAYrvfpen719KUr_iytseHZ6U3hNBjZ0wL9NAcPEJTGZKVOvjRvMNS6_gdaskKeYYymdalhA" alt="Puzzle 小號肩背包" class="w-full h-full object-cover" data-stitch-original-src="6aa536a59b273bd9===../../images/prod_puzzle_bag.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-gutter-xs left-gutter-xs bg-light-surface-container-lowest text-light-primary px-gutter-sm py-0.5 border border-light-outline-variant font-label text-label-sm">NEW</span>
+              <button type="button" data-fav-btn="puzzle-small" onclick="event.preventDefault(); event.stopPropagation(); toggleFavorite(&#39;puzzle-small&#39;);" aria-label="收藏 Puzzle 小號肩背包" aria-pressed="false" class="absolute top-gutter-xs right-gutter-xs z-10 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface line-clamp-1">Puzzle 小號肩背包</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-clamp-1">經典緞面小牛皮</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">NT$ 115,000</span>
+                <div class="flex items-center gap-1" aria-label="可選顏色">
+                  <span class="w-2.5 h-2.5 rounded-full bg-accent border border-light-outline-variant"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-primary border border-light-outline-variant"></span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 2 -->
+          <a href="../product-detail/ProductDetail.html" data-category="bags" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-item bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col overflow-hidden hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEPELwNhSvYjwVxTTUfm_bzjEPviusxMxIGHichT4uGheNIfZJsvk6iKjuwRyXYYZySZMToSopYPkrKVt3Ky5iLLd_VOFPMU5MIcNW0Mg_80VYhcWwqaO9ZfRgTG-BJzZD4OZMWbjIX2J239KQxINXCNBrfqyOCYdzu0LxvQBUJlBw5tPJrj6UJP5oe-zs76dIBWWis8ldRpzwowIPiZIphOA_Yt0TQ_K5F0_Pq9h3B2UtrKZJ9SI4J-WROzc" alt="Flamenco 手拿包" class="w-full h-full object-cover" data-stitch-original-src="d9b9375eb3b37ed2===../../images/prod_flamenco_clutch.jpg">
+              <button type="button" data-fav-btn="flamenco-clutch" onclick="event.preventDefault(); event.stopPropagation(); toggleFavorite(&#39;flamenco-clutch&#39;);" aria-label="收藏 Flamenco 手拿包" aria-pressed="false" class="absolute top-gutter-xs right-gutter-xs z-10 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface line-clamp-1">Flamenco 手拿包</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-clamp-1">暖沙色納帕小牛皮</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">NT$ 89,000</span>
+                <div class="flex items-center gap-1" aria-label="可選顏色">
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-secondary-container border border-light-outline-variant"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-tertiary border border-light-outline-variant"></span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 3 -->
+          <a href="../product-detail/ProductDetail.html" data-category="bags" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-item bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col overflow-hidden hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPBaDzxSNFuK5WKmIn-ahwJQF14LlGIxcYkRRffzxzkTg2-ehxbxI_UMl5xyz-uHcKlZOm2i53kejSZWUUB_kyh-HzjSMKrg_-buygR3ZZNOYHeilo2YdtboIh_MtXmRemcNsvsdSchHOUiiP22mxKDq-1SzUw7n6rlVtE9cpQZ1Qe24tQGSk-PC_1pItS60q6yl5s5f2FykNcwi3JLdZelzKPv4Wfw2c_oAL1GDePZ0y02_2so5VF72w" alt="Squeeze 中號肩背包" class="w-full h-full object-cover" data-stitch-original-src="8308476a5f956c76===../../images/prod_squeeze_bag.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-gutter-xs left-gutter-xs bg-light-surface-container-lowest text-light-secondary px-gutter-sm py-0.5 border border-light-outline-variant font-label text-label-sm">HOT</span>
+              <button type="button" data-fav-btn="squeeze-medium" onclick="event.preventDefault(); event.stopPropagation(); toggleFavorite(&#39;squeeze-medium&#39;);" aria-label="收藏 Squeeze 中號肩背包" aria-pressed="false" class="absolute top-gutter-xs right-gutter-xs z-10 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface line-clamp-1">Squeeze 中號肩背包</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-clamp-1">深 Espresso 納帕羊皮</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">NT$ 128,000</span>
+                <div class="flex items-center gap-1">
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-tertiary border border-light-outline-variant"></span>
+                </div>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 4 -->
+          <a href="../product-detail/ProductDetail.html" data-category="scent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-item bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col overflow-hidden hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVPUjHvm2bKBlw_EIQOdiTeENIplP7SoIhj0r6A2pFYlQADEhzCHEgQik3r-ld41O3UbFUTTZdfLVAiy8suJtja-DIiBj52Fz5Elmf2V5BWoDm_evt4aHKdS6v4Hw1_e7Y-7CtxQL9YVjX--eLQ6ZgPvgO58mW7e4bFxk54YiMj_Lc_Nk2HpSPmTmRrHw5iXT_uQDoapnsyHu9F3qdIh145ITyf-RicGafoof1xGLhYQeo_axgT4tBZeBqfY8X5Ts" alt="001 Woman 淡香精" class="w-full h-full object-cover" data-stitch-original-src="e8e1ce5256684e7b===../../images/prod_botanical_perfume.jpg">
+              <button type="button" data-fav-btn="001-woman" onclick="event.preventDefault(); event.stopPropagation(); toggleFavorite(&#39;001-woman&#39;);" aria-label="收藏 001 Woman 淡香精" aria-pressed="false" class="absolute top-gutter-xs right-gutter-xs z-10 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface line-clamp-1">001 Woman 淡香精</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-clamp-1">100ml 木質花香調</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">NT$ 6,150</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 5 -->
+          <a href="../product-detail/ProductDetail.html" data-category="capsule" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-item bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col overflow-hidden hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhJyqcUQpVwHf75UIt1oJ2_R0hqyb5nSOd7JNgkxifriF_Ti9JKX8hiUKIcCNJfq1zlsKXUo5t9mvML6Nc3HQY3_YP4VG7gf1jrWUSPPaI-B4c2Y3Z1uWlFjrvVPgdmDJU9QMHihz-hyTlOmn3cGZ-0PFYdc6iqM9rM1plB21b_zh_OluH8jiT0doW26LANh_7rXERSqNIJ7UG1rktioZAkjtDT0Z0ZFWsGDgjLZarM8fveZJxoxeDwKZqJw" alt="Paula&#39;s Ibiza 編織籃" class="w-full h-full object-cover" data-stitch-original-src="c603ecb0b0123100===../../images/prod_paulas_basket.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-gutter-xs left-gutter-xs bg-light-surface-container-lowest text-light-primary px-gutter-sm py-0.5 border border-light-outline-variant font-label text-label-sm">LIMITED</span>
+              <button type="button" data-fav-btn="paulas-basket" onclick="event.preventDefault(); event.stopPropagation(); toggleFavorite(&#39;paulas-basket&#39;);" aria-label="收藏 Paula&#39;s Ibiza 編織提籃" aria-pressed="false" class="absolute top-gutter-xs right-gutter-xs z-10 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface line-clamp-1">Paula&#39;s Ibiza 編織提籃</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-clamp-1">棕櫚葉與小牛皮拼接</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">NT$ 21,000</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 6 -->
+          <a href="../product-detail/ProductDetail.html" data-category="rtw" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-item bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col overflow-hidden hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1TnVhpwgq_-OONa205qXMEwXUC2YlhB--51f7zNeseFBMfF6ToRO6Xm-iCd8mk6ad_shNbNTCqr3BWcLwY5zintF0Zw9JdAjz_hRHOWnYuM7lcHznX7Br9Neo4RO5itiEo_1epV-cucCHIC_DhdSMVJd0gj_AP08-kdmKI5NV8322yt4d--WRIPXcQFctjWsjIuLRnIuuIQMnNLffvoJW4cSMQYxWA19qdre7NInTK7NRcfdK27zZHoj9" alt="Anagram 羊毛針織開衫" class="w-full h-full object-cover" data-stitch-original-src="570ad19d16d80695===../../images/prod_anagram_knit.jpg">
+              <button type="button" data-fav-btn="anagram-knit" onclick="event.preventDefault(); event.stopPropagation(); toggleFavorite(&#39;anagram-knit&#39;);" aria-label="收藏 Anagram 羊毛針織開衫" aria-pressed="false" class="absolute top-gutter-xs right-gutter-xs z-10 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-sm flex-1 flex flex-col justify-between gap-gutter-xs">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface line-clamp-1">Anagram 羊毛針織開衫</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-clamp-1">象牙白初剪羊毛</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-surface">NT$ 39,500</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Empty Search Result State -->
+        <div id="search-empty-state" class="hidden py-gutter-xl px-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col items-center text-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant">search_off</span>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">找不到符合條件的商品</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">請嘗試其他關鍵字，或清除搜尋條件查看全部商品。</p>
+          <button type="button" onclick="clearSearch()" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">
+            <span data-design-text-token="label-md">清除搜尋</span>
+          </button>
+        </div>
+
+        <div class="pt-gutter-sm">
+          <a href="../catalog-filter/CatalogFilter.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">查看全部 24 件新品</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Native App Bottom Tab Bar -->
+    <nav aria-label="應用程式導覽" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 items-center">
+      <a href="#" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+      </a>
+      <a href="../catalog-filter/CatalogFilter.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">category</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">分類</span>
+      </a>
+      <a href="../cart-checkout/CartCheckout.html" class="relative flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">購物袋</span>
+        <span data-design-text-token="label-sm" class="absolute top-0.5 right-5 min-w-[16px] h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">會員</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    const WISHLIST_KEY = 'loewe_wishlist_ids';
+    const DEFAULT_WISHLIST = ['puzzle-small', 'flamenco-clutch'];
+    let memoryWishlist = [...DEFAULT_WISHLIST];
+
+    function getWishlist() {
+      try {
+        const raw = localStorage.getItem(WISHLIST_KEY);
+        if (raw !== null) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      try {
+        if (window.name && window.name.startsWith('LOEWE_WL:')) {
+          const parsed = JSON.parse(window.name.slice(9));
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      return memoryWishlist;
+    }
+
+    function saveWishlist(ids) {
+      memoryWishlist = ids;
+      try {
+        window.name = 'LOEWE_WL:' + JSON.stringify(ids);
+      } catch (e) {}
+      try {
+        localStorage.setItem(WISHLIST_KEY, JSON.stringify(ids));
+      } catch (e) {}
+    }
+
+    function syncWishlistUI() {
+      const ids = getWishlist();
+      const badge = document.getElementById('wishlist-badge');
+      if (badge) {
+        badge.textContent = String(ids.length);
+        badge.classList.toggle('hidden', ids.length === 0);
+      }
+      document.querySelectorAll('[data-fav-btn]').forEach(btn => {
+        const id = btn.getAttribute('data-fav-btn');
+        const isFav = ids.includes(id);
+        const icon = btn.querySelector('.material-symbols-outlined');
+        btn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
+        if (isFav) {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          btn.classList.remove('text-light-on-surface-variant');
+          btn.classList.add('text-light-error', 'border-light-error');
+        } else {
+          icon.style.fontVariationSettings = "'FILL' 0";
+          btn.classList.remove('text-light-error', 'border-light-error');
+          btn.classList.add('text-light-on-surface-variant');
+        }
+      });
+    }
+
+    function toggleFavorite(id) {
+      const ids = getWishlist();
+      const idx = ids.indexOf(id);
+      if (idx >= 0) {
+        ids.splice(idx, 1);
+      } else {
+        ids.push(id);
+      }
+      saveWishlist(ids);
+      syncWishlistUI();
+    }
+
+    window.addEventListener('storage', function (e) {
+      if (e.key === WISHLIST_KEY) syncWishlistUI();
+    });
+
+    let currentCategory = 'all';
+    let currentSearchQuery = '';
+    const CATEGORY_KEYWORDS = {
+      bags: '經典包款 包款皮件 bag leather',
+      rtw: '時裝服飾 rtw 針織 羊毛',
+      scent: '香氛居家 香水 淡香精 perfume',
+      capsule: "聯名系列 paula's ibiza 編織"
+    };
+
+    function applyHomeFilters() {
+      const q = currentSearchQuery.trim().toLowerCase();
+      const heroEl = document.getElementById('hero-campaign');
+      const productsSection = document.getElementById('new-products');
+      if (heroEl && productsSection) {
+        heroEl.classList.toggle('hidden', q.length > 0);
+        productsSection.classList.toggle('pt-gutter-lg', q.length > 0);
+      }
+
+      let visibleCount = 0;
+
+      document.querySelectorAll('#home-grid .product-item').forEach(card => {
+        const cat = card.dataset.category || '';
+        const title = (card.querySelector('h3')?.textContent || '').toLowerCase();
+        const desc = (card.querySelector('p')?.textContent || '').toLowerCase();
+        const catText = (CATEGORY_KEYWORDS[cat] || '').toLowerCase();
+        const searchable = `loewe ${title} ${desc} ${cat} ${catText}`;
+
+        const matchesCat = currentCategory === 'all' || cat === currentCategory;
+        const matchesQuery = !q || searchable.includes(q);
+
+        if (matchesCat && matchesQuery) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      const emptyEl = document.getElementById('search-empty-state');
+      if (emptyEl) {
+        emptyEl.classList.toggle('hidden', visibleCount > 0);
+      }
+    }
+
+    function toggleSearchBar(e) {
+      if (e) e.stopPropagation();
+      const panel = document.getElementById('search-bar-panel');
+      const btn = document.getElementById('search-toggle-btn');
+      const input = document.getElementById('search-input');
+      const isHidden = panel.classList.contains('hidden');
+      if (isHidden) {
+        panel.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        setTimeout(() => input.focus(), 50);
+      } else {
+        closeSearchBar();
+      }
+    }
+
+    function closeSearchBar() {
+      const panel = document.getElementById('search-bar-panel');
+      const btn = document.getElementById('search-toggle-btn');
+      panel.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+
+    function handleSearch(val) {
+      currentSearchQuery = val;
+      const clearBtn = document.getElementById('search-clear-btn');
+      if (clearBtn) {
+        if (val.trim().length > 0) {
+          clearBtn.classList.remove('hidden');
+          clearBtn.classList.add('inline-flex');
+        } else {
+          clearBtn.classList.add('hidden');
+          clearBtn.classList.remove('inline-flex');
+        }
+      }
+      applyHomeFilters();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById('search-input');
+      if (input) {
+        input.value = '';
+        input.focus();
+      }
+      handleSearch('');
+    }
+
+    function filterHome(category, btn) {
+      currentCategory = category;
+      const buttons = btn.parentElement.querySelectorAll('button');
+      buttons.forEach(b => {
+        b.setAttribute('aria-pressed', 'false');
+        b.className = 'shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:border-light-primary';
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.className = 'shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md';
+
+      applyHomeFilters();
+    }
+
+    document.addEventListener('click', function (e) {
+      const header = document.getElementById('app-header');
+      const panel = document.getElementById('search-bar-panel');
+      if (panel && !panel.classList.contains('hidden') && header && !header.contains(e.target)) {
+        closeSearchBar();
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', syncWishlistUI);
+    syncWishlistUI();
+  </script>
+
+
+</body></html>
