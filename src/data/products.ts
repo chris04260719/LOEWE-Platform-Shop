@@ -1,12 +1,14 @@
 import { CategoryId, MaterialGroup, Product } from '../types';
 
+const localAsset = (filename: string) => `${import.meta.env.BASE_URL}src/assets/images/${filename}`;
+
 export const HERO_CAMPAIGN = {
   seasonLabel: 'AUTUMN / WINTER 2026',
   title: '西班牙工藝與幾何美學',
   description: '探索全新 Puzzle 與 Flamenco 柔韌皮件，感受馬德里工坊的細膩手感與當代輪廓。',
   image:
     'https://lh3.googleusercontent.com/aida/ALJJyrBtu50zqBUZuNPEvvSYuE0hTAkTcaMyTLeHtAQSFRJPNJxm1_DZnL7AJIEhsedfxFjQr-KJBrcOeXsHhhRKKK-YnzA9vNj3v-ibn50Cw97dZy-6GcQs6FxEAbZgrF2MITiDr4xy8mOqTlhPGLtvPwC0riKV6cXVSDCoRZaE1aro3ZqTEgysLFhoM5PDcwwZsnSxCha4hYx8ZAje4w76v6obUkvYT71WJmVmnQv9vHx5_aF8Y07KpJR4B1Hz2k8',
-  fallbackImage: '/src/assets/images/prod_hammock_bag_1796808828413.jpg',
+  fallbackImage: localAsset('prod_hammock_bag_1796808828413.jpg'),
   alt: 'LOEWE Puzzle 經典幾何小牛皮肩背包展示於西班牙洞石與地中海光影之中',
   featuredProductId: 'puzzle-small',
 };
@@ -49,12 +51,12 @@ const IMG_BASKET =
 const IMG_KNIT =
   'https://lh3.googleusercontent.com/aida/ALJJyrD1TnVhpwgq_-OONa205qXMEwXUC2YlhB--51f7zNeseFBMfF6ToRO6Xm-iCd8mk6ad_shNbNTCqr3BWcLwY5zintF0Zw9JdAjz_hRHOWnYuM7lcHznX7Br9Neo4RO5itiEo_1epV-cucCHIC_DhdSMVJd0gj_AP08-kdmKI5NV8322yt4d--WRIPXcQFctjWsjIuLRnIuuIQMnNLffvoJW4cSMQYxWA19qdre7NInTK7NRcfdK27zZHoj9';
 
-const LOCAL_HAMMOCK = '/src/assets/images/prod_hammock_bag_1796808828413.jpg';
-const LOCAL_GATE = '/src/assets/images/prod_gate_bag_1796808826298.jpg';
-const LOCAL_SCARF = '/src/assets/images/prod_anagram_scarf_1796808824724.jpg';
-const LOCAL_CANDLE = '/src/assets/images/prod_tomato_candle_1796808825056.jpg';
-const LOCAL_LOAFER = '/src/assets/images/prod_leather_loafer_1796808825576.jpg';
-const LOCAL_DENIM = '/src/assets/images/prod_denim_jacket_1796808825401.jpg';
+const LOCAL_HAMMOCK = localAsset('prod_hammock_bag_1796808828413.jpg');
+const LOCAL_GATE = localAsset('prod_gate_bag_1796808826298.jpg');
+const LOCAL_SCARF = localAsset('prod_anagram_scarf_1796808824724.jpg');
+const LOCAL_CANDLE = localAsset('prod_tomato_candle_1796808825056.jpg');
+const LOCAL_LOAFER = localAsset('prod_leather_loafer_1796808825576.jpg');
+const LOCAL_DENIM = localAsset('prod_denim_jacket_1796808825401.jpg');
 
 export const PRODUCTS: Product[] = [
   // 1-6: Featured Stitch Homepage Products
